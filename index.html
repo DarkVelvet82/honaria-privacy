@@ -3,73 +3,159 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Politique de confidentialité — Tales of Honaria</title>
+  <title>Privacy Policy / Politique de confidentialité — Tales of Honaria</title>
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
     h1 { border-bottom: 2px solid #333; padding-bottom: 0.3rem; }
     h2 { margin-top: 2rem; color: #444; }
     code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
+    .lang-switch { position: sticky; top: 0; background: #fff; padding: 0.5rem 0; border-bottom: 1px solid #eee; margin-bottom: 1.5rem; z-index: 10; }
+    .lang-switch a { margin-right: 1rem; text-decoration: none; color: #0366d6; font-weight: 600; }
+    .lang-switch a:hover { text-decoration: underline; }
+    section { scroll-margin-top: 60px; }
+    .divider { border: 0; border-top: 4px double #ccc; margin: 4rem 0 2rem; }
   </style>
 </head>
 <body>
-  <h1>Politique de confidentialité — Tales of Honaria</h1>
-  <p><strong>Dernière mise à jour :</strong> 26 mai 2026</p>
 
-  <p>Cette politique décrit les données collectées et utilisées par l'application mobile <em>Tales of Honaria</em> (ci-après « l'Application »).</p>
+  <nav class="lang-switch">
+    <a href="#fr">🇫🇷 Français</a>
+    <a href="#en">🇬🇧 English</a>
+  </nav>
 
-  <h2>1. Données collectées</h2>
-  <p>Par défaut, l'Application ne demande ni adresse e-mail, ni nom réel, ni mot de passe : un pseudo suffit pour jouer. Les données suivantes peuvent être traitées :</p>
-  <ul>
-    <li><strong>Pseudo</strong> choisi par l'utilisateur (affiché en jeu).</li>
-    <li><strong>Identifiant de joueur</strong> généré automatiquement, utilisé pour inviter un ami en partie.</li>
-    <li><strong>Progression de jeu</strong> : decks, cartes débloquées, avancement de l'histoire, statistiques de parties, paramètres (langue, audio, avatar).</li>
-    <li><strong>Jeton de notification push</strong> (Android uniquement) : identifiant technique fourni par Firebase Cloud Messaging, utilisé pour notifier d'une partie en cours.</li>
-  </ul>
+  <!-- ============================================ -->
+  <!-- FRENCH                                       -->
+  <!-- ============================================ -->
 
-  <p>Si l'utilisateur choisit de connecter son compte via <strong>Sign in with Apple</strong> ou <strong>Google Sign-In</strong> (pour sauvegarder et restaurer sa progression entre appareils), les données suivantes peuvent en outre être collectées :</p>
-  <ul>
-    <li><strong>Adresse e-mail</strong> liée au compte Apple ou Google. Avec Apple, l'utilisateur peut choisir une adresse relais privée (<code>xxx@privaterelay.appleid.com</code>) à la place de son adresse réelle.</li>
-    <li><strong>Identifiant unique du compte</strong> Apple ou Google (token technique stable).</li>
-    <li><strong>Nom d'affichage et photo de profil</strong> (Google uniquement, si fournis par le compte).</li>
-  </ul>
+  <section id="fr" lang="fr">
+    <h1>Politique de confidentialité — Tales of Honaria</h1>
+    <p><strong>Dernière mise à jour :</strong> 26 mai 2026</p>
 
-  <p>Ces informations servent exclusivement à associer la progression de jeu au compte et à la retrouver après réinstallation ou changement d'appareil. Elles ne sont jamais utilisées à des fins marketing.</p>
+    <p>Cette politique décrit les données collectées et utilisées par l'application mobile <em>Tales of Honaria</em> (ci-après « l'Application »).</p>
 
-  <h2>2. Où sont stockées ces données</h2>
-  <ul>
-    <li>Localement sur l'appareil (progression, préférences).</li>
-    <li>Sur un serveur de jeu dédié <strong>Nakama</strong>, hébergé en Europe (Finlande), pour permettre le multijoueur et la synchronisation entre appareils.</li>
-  </ul>
+    <h2>1. Données collectées</h2>
+    <p>Par défaut, l'Application ne demande ni adresse e-mail, ni nom réel, ni mot de passe : un pseudo suffit pour jouer. Les données suivantes peuvent être traitées :</p>
+    <ul>
+      <li><strong>Pseudo</strong> choisi par l'utilisateur (affiché en jeu).</li>
+      <li><strong>Identifiant de joueur</strong> généré automatiquement, utilisé pour inviter un ami en partie.</li>
+      <li><strong>Progression de jeu</strong> : decks, cartes débloquées, avancement de l'histoire, statistiques de parties, paramètres (langue, audio, avatar).</li>
+      <li><strong>Jeton de notification push</strong> (Android uniquement) : identifiant technique fourni par Firebase Cloud Messaging, utilisé pour notifier d'une partie en cours.</li>
+    </ul>
 
-  <h2>3. Partage avec des tiers</h2>
-  <p>Aucune donnée personnelle n'est vendue ni partagée à des fins publicitaires. L'Application utilise les services techniques suivants :</p>
-  <ul>
-    <li><strong>Nakama</strong> (Heroic Labs) : serveur de jeu multijoueur, hébergé en Finlande.</li>
-    <li><strong>Sign in with Apple</strong> : authentification optionnelle (iOS). Apple peut recevoir une requête de validation du jeton lors de la connexion.</li>
-    <li><strong>Google Sign-In</strong> : authentification optionnelle (Android, iOS). Google peut recevoir une requête de validation du jeton lors de la connexion.</li>
-    <li><strong>Firebase Cloud Messaging</strong> (Google) : notifications push sur Android.</li>
-    <li><strong>Apple Push Notification service</strong> : notifications push sur iOS, si activées.</li>
-  </ul>
+    <p>Si l'utilisateur choisit de connecter son compte via <strong>Sign in with Apple</strong> ou <strong>Google Sign-In</strong> (pour sauvegarder et restaurer sa progression entre appareils), les données suivantes peuvent en outre être collectées :</p>
+    <ul>
+      <li><strong>Adresse e-mail</strong> liée au compte Apple ou Google. Avec Apple, l'utilisateur peut choisir une adresse relais privée (<code>xxx@privaterelay.appleid.com</code>) à la place de son adresse réelle.</li>
+      <li><strong>Identifiant unique du compte</strong> Apple ou Google (token technique stable).</li>
+      <li><strong>Nom d'affichage et photo de profil</strong> (Google uniquement, si fournis par le compte).</li>
+    </ul>
 
-  <h2>4. Publicité et suivi</h2>
-  <p>L'Application ne contient <strong>aucune publicité</strong>, n'utilise <strong>aucun traqueur publicitaire</strong>, et ne partage aucune donnée avec des régies publicitaires ou d'analyse tierces.</p>
+    <p>Ces informations servent exclusivement à associer la progression de jeu au compte et à la retrouver après réinstallation ou changement d'appareil. Elles ne sont jamais utilisées à des fins marketing.</p>
 
-  <h2>5. Enfants</h2>
-  <p>L'Application est destinée à un public général (classification 13+). Aucune donnée permettant d'identifier un enfant de moins de 13 ans n'est volontairement collectée.</p>
+    <h2>2. Où sont stockées ces données</h2>
+    <ul>
+      <li>Localement sur l'appareil (progression, préférences).</li>
+      <li>Sur un serveur de jeu dédié <strong>Nakama</strong>, hébergé en Europe (Finlande), pour permettre le multijoueur et la synchronisation entre appareils.</li>
+    </ul>
 
-  <h2>6. Vos droits</h2>
-  <p>Conformément au RGPD, vous pouvez à tout moment :</p>
-  <ul>
-    <li>Demander la suppression de votre compte et de toutes ses données associées,</li>
-    <li>Déconnecter votre identité Apple ou Google depuis l'écran « Mon compte » du jeu,</li>
-    <li>Demander un export de vos données.</li>
-  </ul>
-  <p>Toute demande peut être adressée à l'e-mail de contact ci-dessous. La suppression est effective sous 30 jours.</p>
+    <h2>3. Partage avec des tiers</h2>
+    <p>Aucune donnée personnelle n'est vendue ni partagée à des fins publicitaires. L'Application utilise les services techniques suivants :</p>
+    <ul>
+      <li><strong>Nakama</strong> (Heroic Labs) : serveur de jeu multijoueur, hébergé en Finlande.</li>
+      <li><strong>Sign in with Apple</strong> : authentification optionnelle (iOS). Apple peut recevoir une requête de validation du jeton lors de la connexion.</li>
+      <li><strong>Google Sign-In</strong> : authentification optionnelle (Android, iOS). Google peut recevoir une requête de validation du jeton lors de la connexion.</li>
+      <li><strong>Firebase Cloud Messaging</strong> (Google) : notifications push sur Android.</li>
+      <li><strong>Apple Push Notification service</strong> : notifications push sur iOS, si activées.</li>
+    </ul>
 
-  <h2>7. Contact</h2>
-  <p>Pour toute question ou demande relative à vos données : <a href="mailto:theodum82@gmail.com">theodum82@gmail.com</a></p>
+    <h2>4. Publicité et suivi</h2>
+    <p>L'Application ne contient <strong>aucune publicité</strong>, n'utilise <strong>aucun traqueur publicitaire</strong>, et ne partage aucune donnée avec des régies publicitaires ou d'analyse tierces.</p>
 
-  <h2>8. Modifications</h2>
-  <p>Cette politique peut être mise à jour. La date de dernière modification est indiquée en haut de cette page.</p>
+    <h2>5. Enfants</h2>
+    <p>L'Application est destinée à un public général (classification 13+). Aucune donnée permettant d'identifier un enfant de moins de 13 ans n'est volontairement collectée.</p>
+
+    <h2>6. Vos droits</h2>
+    <p>Conformément au RGPD, vous pouvez à tout moment :</p>
+    <ul>
+      <li>Demander la suppression de votre compte et de toutes ses données associées,</li>
+      <li>Déconnecter votre identité Apple ou Google depuis l'écran « Mon compte » du jeu,</li>
+      <li>Demander un export de vos données.</li>
+    </ul>
+    <p>Toute demande peut être adressée à l'e-mail de contact ci-dessous. La suppression est effective sous 30 jours.</p>
+
+    <h2>7. Contact</h2>
+    <p>Pour toute question ou demande relative à vos données : <a href="mailto:theodum82@gmail.com">theodum82@gmail.com</a></p>
+
+    <h2>8. Modifications</h2>
+    <p>Cette politique peut être mise à jour. La date de dernière modification est indiquée en haut de cette page.</p>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ============================================ -->
+  <!-- ENGLISH                                      -->
+  <!-- ============================================ -->
+
+  <section id="en" lang="en">
+    <h1>Privacy Policy — Tales of Honaria</h1>
+    <p><strong>Last updated:</strong> May 26, 2026</p>
+
+    <p>This policy describes the data collected and used by the mobile application <em>Tales of Honaria</em> (hereafter "the Application").</p>
+
+    <h2>1. Data collected</h2>
+    <p>By default, the Application does not require an email address, real name, or password: a nickname is enough to play. The following data may be processed:</p>
+    <ul>
+      <li><strong>Nickname</strong> chosen by the user (shown in-game).</li>
+      <li><strong>Player ID</strong> generated automatically, used to invite a friend to a match.</li>
+      <li><strong>Game progression</strong>: decks, unlocked cards, story progress, match statistics, settings (language, audio, avatar).</li>
+      <li><strong>Push notification token</strong> (Android only): technical identifier provided by Firebase Cloud Messaging, used to notify of an ongoing match.</li>
+    </ul>
+
+    <p>If the user chooses to link their account through <strong>Sign in with Apple</strong> or <strong>Google Sign-In</strong> (to save and restore progression across devices), the following data may additionally be collected:</p>
+    <ul>
+      <li><strong>Email address</strong> tied to the Apple or Google account. With Apple, the user may opt for a private relay address (<code>xxx@privaterelay.appleid.com</code>) instead of their real one.</li>
+      <li><strong>Unique account identifier</strong> from Apple or Google (a stable technical token).</li>
+      <li><strong>Display name and profile picture</strong> (Google only, when provided by the account).</li>
+    </ul>
+
+    <p>This information is used solely to associate game progression with the account and to retrieve it after reinstall or device change. It is never used for marketing.</p>
+
+    <h2>2. Where this data is stored</h2>
+    <ul>
+      <li>Locally on the device (progression, preferences).</li>
+      <li>On a dedicated <strong>Nakama</strong> game server hosted in Europe (Finland), to enable multiplayer and cross-device synchronization.</li>
+    </ul>
+
+    <h2>3. Sharing with third parties</h2>
+    <p>No personal data is sold or shared for advertising purposes. The Application uses the following technical services:</p>
+    <ul>
+      <li><strong>Nakama</strong> (Heroic Labs): multiplayer game server, hosted in Finland.</li>
+      <li><strong>Sign in with Apple</strong>: optional authentication (iOS). Apple may receive a token validation request at sign-in time.</li>
+      <li><strong>Google Sign-In</strong>: optional authentication (Android, iOS). Google may receive a token validation request at sign-in time.</li>
+      <li><strong>Firebase Cloud Messaging</strong> (Google): push notifications on Android.</li>
+      <li><strong>Apple Push Notification service</strong>: push notifications on iOS, when enabled.</li>
+    </ul>
+
+    <h2>4. Advertising and tracking</h2>
+    <p>The Application contains <strong>no advertising</strong>, uses <strong>no ad trackers</strong>, and shares no data with third-party advertising networks or analytics providers.</p>
+
+    <h2>5. Children</h2>
+    <p>The Application is intended for a general audience (13+ rating). No data identifying a child under 13 is knowingly collected.</p>
+
+    <h2>6. Your rights</h2>
+    <p>Under GDPR, you may at any time:</p>
+    <ul>
+      <li>Request the deletion of your account and all associated data,</li>
+      <li>Unlink your Apple or Google identity from the "My Account" screen in-game,</li>
+      <li>Request an export of your data.</li>
+    </ul>
+    <p>Any request may be sent to the contact email below. Deletion is effective within 30 days.</p>
+
+    <h2>7. Contact</h2>
+    <p>For any question or request about your data: <a href="mailto:theodum82@gmail.com">theodum82@gmail.com</a></p>
+
+    <h2>8. Updates</h2>
+    <p>This policy may be updated. The last modification date is shown at the top of this page.</p>
+  </section>
+
 </body>
 </html>
